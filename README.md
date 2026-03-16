@@ -1,0 +1,2 @@
+# guitarStringPhysicalModel
+Simulador de guitarra
